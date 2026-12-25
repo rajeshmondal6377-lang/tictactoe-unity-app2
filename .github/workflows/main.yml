@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip project
-        run: unzip -o tictoc-unity-ads-github-app.zip -d project
+        run: for f in *.zip; do unzip -o "$f" -d project; done
 
       - name: Setup Java 17
         uses: actions/setup-java@v4
